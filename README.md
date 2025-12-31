@@ -12,7 +12,7 @@ Les scripts développés permettent notamment :
 - la production de tableaux statistiques,
 - la génération de visualisations (nuages de mots, graphiques).
 
-## Langages et outils utilisées
+## Langages et outils utilisés
 - **Bash** : automatisation des traitements textuels, gestion de corpus, pipelines Unix
 - **Python** : analyses textométriques, statistiques et visualisations
 - **HTML / CSS / JavaScript** : mise en forme et présentation des résultats sur le site
